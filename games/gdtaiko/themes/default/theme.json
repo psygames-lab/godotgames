@@ -1,0 +1,19 @@
+{
+  "name": "Default",
+  "note_don": "res://assets/notes/note_don.png",
+  "note_ka": "res://assets/notes/note_ka.png",
+  "sfx_don": "res://assets/sfx/don.wav",
+  "sfx_ka": "res://assets/sfx/ka.wav",
+  "font_main": "",
+  "lane_color": "#1b1b1b",
+  "gogo_color": "#f5a623",
+  "hud_top_band_color": "#141417",
+  "gauge_fill_color": "#ff9f1c",
+  "result_panel_color": "#141417",
+  "lane_panel_color": "#101317",
+  "lane_border_color": "#d1a45f",
+  "lane_text_strip_color": "#2f3034",
+  "drum_body_color": "#3f444a",
+  "drum_face_color": "#f3d6a3",
+  "hit_target_color": "#b9bec4"
+}
