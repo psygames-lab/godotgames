@@ -1,5 +1,12 @@
 # Godot Games
 
+> [!IMPORTANT]
+> Development has moved to independent game repositories. Open the relevant repository for current source, setup instructions and issues.
+>
+> [GDTaiko](https://github.com/psygames-lab/GDTaiko) · [Pacman · Godot](https://github.com/psygames-lab/pacman-godot)
+
+## Archived collection
+
 Godot projects for PsyGames Lab. Each game lives in its own folder under `games/`. Open the project in Godot 4.6.2 and press **F5** to play.
 
 | Game | Project | Research tools |
